@@ -1,0 +1,24 @@
+{
+  "name": "nova-screen",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:portable": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.nova.screen",
+    "productName": "NOVA SCREEN",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "icon": "NOVA_SCREEN.ico",
+      "target": "portable"
+    }
+  }
+}
