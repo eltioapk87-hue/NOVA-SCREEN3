@@ -1,0 +1,24 @@
+NOVA SCREEN — Lanzador para Windows
+
+Qué hace:
+- Al abrir NOVA_SCREEN.bat, intenta abrir NOVA SCREEN en una ventana de aplicación de Microsoft Edge o Google Chrome.
+- El modo --app oculta las pestañas y la barra de direcciones del navegador.
+- Si no encuentra Edge ni Chrome, abre el enlace en el navegador predeterminado normal.
+
+Enlace:
+https://tubular-sunburst-f0a988.netlify.app/
+
+Cómo usar:
+1. Extrae todo el ZIP a una carpeta de tu PC.
+2. Haz doble clic en NOVA_SCREEN.bat.
+3. Para abrirlo sin que aparezca la ventana negra del BAT, haz doble clic en NOVA_SCREEN_SILENCIOSO.vbs.
+
+Crear acceso directo con icono:
+1. Clic derecho en NOVA_SCREEN_SILENCIOSO.vbs > Crear acceso directo.
+2. Clic derecho en el acceso directo > Propiedades > Cambiar icono.
+3. Selecciona NOVA_SCREEN.ico.
+4. Puedes cambiar ese icono por el logo definitivo más adelante.
+
+Nota:
+Este paquete es un lanzador de ventana de aplicación, no un instalador .EXE nativo.
+El grabador y sus funciones dependen de lo que implemente el sitio enlazado. Para grabación de pantalla, Windows/navegador puede pedir permisos de captura y micrófono.
